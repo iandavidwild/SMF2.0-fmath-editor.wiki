@@ -6,4 +6,6 @@ The files contained in this repository comprise a version of the [fMath editor](
 
 Please ensure you have the fMath mod installed in your forum before installing the fMath editor on your server.
 
-[https://github.com/iandavidwild/SMF2.0-fmath-editor/wiki/Installing-fMath-Editor](Full installation instructions for the fMath editor). 
+[Click here for fMath Editor installation instructions](https://github.com/iandavidwild/SMF2.0-fmath-editor/wiki/Installing-fMath-Editor). 
+
+[Click here to learn how to install the mod package wrapper for fMath](https://github.com/iandavidwild/SMF2.0-fmath-mod/wiki)
