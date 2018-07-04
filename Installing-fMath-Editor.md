@@ -12,7 +12,7 @@ In this guide we will show you how to install the Editor so that clicking on the
 
 # Getting the files onto your server
 
-1. Download the fMath editor (either as a ZIP or TAR.GZ bundle) from this project's [Releases page](https://github.com/iandavidwild/SMF2.0-fmath-edi1. tor/releases). Be sure to download the latest release.
+1. Download the fMath editor (either as a ZIP or TAR.GZ bundle) from this project's [Releases page](https://github.com/iandavidwild/SMF2.0-fmath-editor/releases). Be sure to download the latest release.
 2. Upload the editor ZIP or TAR.GZ bundle to your server using the FTP/SFTP client of your choice.
 3. You need to ensure you expand the files into the correct location on your server. In the directory on your server from which your forum is served you will find a directory called 'fmath':
 
