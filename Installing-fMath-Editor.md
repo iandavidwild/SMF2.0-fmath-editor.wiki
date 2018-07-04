@@ -22,7 +22,22 @@ In this guide we will show you how to install the Editor so that clicking on the
 
 [![two_files_in_fmath.png](https://s6.postimg.cc/hiwvtt8v5/two_files_in_fmath.png)](https://postimg.cc/image/dzay40659/)
 
-6. Remove these two files and expand the ZIP/TAR.GZ bundle into this folder:
+6. Remove these two files and expand the ZIP/TAR.GZ bundle into this folder. NOTE that the bundle may contain another folder with the same name as the ZIP/TAR.GZ file, which in turn contains the editor files. You will need to ensure that the editor files are in the _fmath_ folder and not in a subfolder:
+
+[![fmath_editor_in_place.png](https://s6.postimg.cc/3qigxoxdt/fmath_editor_in_place.png)](https://postimg.cc/image/vqmkhz0u5/)
+
+7. Finally, remember to change ownership of the fMath editor files so that your web server can actually serve them.
+
+# Testing the Installation
+
+Once all the files are in place, add or edit a post and press the fMath button again. Now the editor should now be displayed in the popup:
+
+[![fmath_editor_working.png](https://s6.postimg.cc/ke9z0b2gx/fmath_editor_working.png)](https://postimg.cc/image/agyy78uv1/)
+
+# Troubleshooting
+If the editor doesn't appear then check the following:
+1. Have you copied the fMath editor files to the correct place on your server?
+2. Do the fMath files and folders on your server have the correct permissions?
 
 
 
