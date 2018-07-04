@@ -4,4 +4,4 @@ The files contained in this repository are to be used in conjunction with the [S
 
 Please ensure you have the fMath mod installed in your forum before installing the fMath editor on your server.
 
-Full installation instructions for the fMath Editor only can be found in this wiki here. 
+[https://github.com/iandavidwild/SMF2.0-fmath-editor/wiki/Installing-fMath-Editor](Full installation instructions for the fMath Editor). 
